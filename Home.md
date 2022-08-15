@@ -22,3 +22,19 @@ addCommandHandler('setar', function(player, cmd, vip)
      end
 end)
 ```
+
+### ⚒ Comando de setar pagamento vip
+
+```lua
+addCommandHandler('pagamento', function(player, cmd, value)
+     if vip then
+          local name_vip = '[HS]SistemaVIP'--- Nome da pasta do seu sistema vip.
+          exports[name_vip]:givePlayerPayment(player, tonumber(value))
+          iprint('Você setou o pagamento vip no valor de '..value..' com sucesso')
+     else
+          iprint('digite /pagamento + valor')
+     end
+end)
+````
+
+
