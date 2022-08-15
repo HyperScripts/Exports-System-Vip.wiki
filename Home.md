@@ -27,7 +27,7 @@ end)
 
 ```lua
 addCommandHandler('pagamento', function(player, cmd, value)
-     if vip then
+     if value then
           local name_vip = '[HS]SistemaVIP'--- Nome da pasta do seu sistema vip.
           exports[name_vip]:givePlayerPayment(player, tonumber(value))
           iprint('Você setou o pagamento vip no valor de '..value..' com sucesso')
@@ -37,4 +37,30 @@ addCommandHandler('pagamento', function(player, cmd, value)
 end)
 ````
 
+### ⚒ Comando de gerar uma key no database do sistema
 
+```lua
+addCommandHandler('gerar', function(player, cmd, value)
+     if value then
+          local name_vip = '[HS]SistemaVIP'--- Nome da pasta do seu sistema vip.
+          exports[name_vip]:generateKey(10, tonumber(value))-- o valor '10' representar o tamanho da 'string' que irá gerar.
+          iprint('Você gerou uma key no valor de '..value..' com sucesso')
+     else
+          iprint('digite /gerar + valor')
+     end
+end)
+```
+
+### ⚒ Comando de excluir uma key no database do sistema
+
+```lua
+addCommandHandler('excluir', function(player, cmd, key)
+     if key then
+          local name_vip = '[HS]SistemaVIP'--- Nome da pasta do seu sistema vip.
+          exports[name_vip]:deleteFromKey(tostring(key))
+          iprint('Você excluiu a key '..key..' com sucesso')
+     else
+          iprint('digite /excluir + key')
+     end
+end)
+```
