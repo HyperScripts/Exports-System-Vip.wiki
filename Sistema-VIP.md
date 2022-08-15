@@ -1,4 +1,4 @@
-# 📁 Todas as exports do sistema vip
+# 📂 Todas as exports do sistema vip
 
 ```lua
 exports['[HS]SistemaVIP']:givePlayerVip(elemento, '1')-- elemento player, tipos de vip: ('1', '2', '3', '4')
